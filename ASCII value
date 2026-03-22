@@ -1,0 +1,9 @@
+#include <stdio.h>
+
+int main() {
+ 	char my_char = 'A';
+ 	
+ 	int ascii_value = (int)my_char;
+ 	
+ 	printf("the ASCII value of 'A' is %d\n", ascii_value); 
+}
