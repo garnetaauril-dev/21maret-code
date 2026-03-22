@@ -1,0 +1,28 @@
+//Garneta Auril Triasis-825250032
+
+// no 6
+#include <stdio.h>
+
+int main()
+{
+	int pasir;
+	int semen;
+	int batu_bata;
+	int harga_tukang;
+
+	printf("Contoh penulisan harga: 10000\n");
+	printf("Masukkan harga pasir: \n");
+	scanf("%d", &pasir);
+	printf("Masukkan harga semen: \n");
+	scanf("%d", &semen);
+	printf("Masukkan harga batu bata: \n");
+	scanf("%d", &batu_bata);
+	printf("Berapa harga tukang per m^2? ");
+	scanf("%d", &harga_tukang);
+
+	int biaya = harga_tukang + (pasir + semen + batu_bata);
+
+	printf("Maka, biaya pembuatan tembok per m^2nya = %d ribu", biaya);
+
+	return 0;
+}
